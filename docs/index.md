@@ -1,9 +1,14 @@
 # Welcome to Your Pro Search Features
 
 ## Requirements
-* As the plugin leverages Typesense features – you will need a minimum of version 0.30
-* For typesense Cluster – please visit your cluster configuration
-* If you are self-hosting, please visit [https://typesense.org/downloads/](https://typesense.org/downloads/)
+* **Search with Typesense** 2.2.0 or newer (free plugin, required)
+* **WordPress** 7.2 or greater
+* **PHP** 8.3 or greater
+* **Typesense Server** version 0.30 or newer
+  * For a Typesense Cloud cluster, check your cluster configuration.
+  * If you are self-hosting, see [Typesense downloads](https://typesense.org/downloads/).
+
+**Important:** Search with Typesense Pro 0.4.0 requires Search with Typesense 2.2.0+. Please update the free plugin before or at the same time as Pro.
 
 ### Quick Overview of What You Can Do
 *   **Manage Your Content:** Choose which sections of your website (pages, products, posts) can be searched.
